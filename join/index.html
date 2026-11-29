@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Join Zinema on WhatsApp</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0d12;color:#e8e8ea;font:16px/1.5 system-ui,sans-serif;text-align:center}
+a{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:12px;background:#25d366;color:#04210f;font-weight:700;text-decoration:none}</style>
+</head><body><main><h1>Zinema.lk</h1><p id="msg">Opening WhatsApp…</p><p id="go" hidden><a id="link" href="#">Join the WhatsApp group</a></p>
+<noscript><p>Turn on JavaScript, or open the Zinema app to join.</p></noscript></main>
+<script>
+fetch('../v1/config.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (c) {
+    var l = c && c.group && c.group.invite_link;
+    if (typeof l !== 'string' || l.indexOf('https://chat.whatsapp.com/') !== 0 || /[^A-Za-z0-9:/._-]/.test(l)) throw new Error('no link');
+    document.getElementById('link').href = l;
+    document.getElementById('go').hidden = false;
+    document.getElementById('msg').textContent = (c.group.name || 'Zinema') + ' on WhatsApp';
+    location.replace(l);
+}).catch(function () { document.getElementById('msg').textContent = 'The group link is not available right now. Please try again in a few minutes.'; });
+</script></body></html>
