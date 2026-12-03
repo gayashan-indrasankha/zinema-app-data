@@ -1,9 +1,9 @@
 {
- "version_code": 25,
- "version_name": "1.5.9",
- "url": "https://github.com/gayashan-indrasankha/zinema-app-data/releases/download/v1.5.9/Zinema.lk-1.5.9.apk",
+ "version_code": 26,
+ "version_name": "1.5.10",
+ "url": "https://github.com/gayashan-indrasankha/zinema-app-data/releases/download/v1.5.10/Zinema.lk-1.5.10.apk",
  "latest_url": "https://github.com/gayashan-indrasankha/zinema-app-data/releases/latest/download/Zinema.lk.apk",
- "size": 872341,
- "sha256": "11c4518358355dbba0b758b593e6538b3bb420e3ebdd42cea07d73eae422410d",
- "published_at": "2026-12-02T18:13:25.747Z"
+ "size": 874657,
+ "sha256": "ca973b9e1e3f78b83aa8ba266e5cef8666537f442dea55b3d7b16a88ff0e7633",
+ "published_at": "2026-12-03T07:56:13.791Z"
 }
