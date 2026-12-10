@@ -1,1 +1,1 @@
-{"v":1,"alg":"ES256","kid":"main-2026-11","sig":"WrDVSFw0rRCcvENmvwjBCKXrGMmi3uOCEgJ/fmzNvodw1nlHfz92n28e8Me2UFj9MGhhlmkdiRtfs2JHMB81Ng=="}
+{"v":1,"alg":"ES256","kid":"main-2026-11","sig":"gpWmjxlur5UavfeHDTSHL8iwHnDw9BPn+c9Iv3Xr6wf89pFcvgxzRhLrNXfxHVuu8Qm80ULWB0Rx/I7r0oWffA=="}
